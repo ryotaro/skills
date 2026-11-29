@@ -58,9 +58,12 @@ description: >-
 - In any turn, draw the example by default when understanding depends on sequence,
   branching, relationships, or changing state. Label the relevant values or decisions
   so the learner can read the diagram as the worked example; do not narrate it twice.
-- Prefer quick, lightweight diagrams such as ASCII art, arrows, small tables, or Mermaid
-  charts. Aim for understanding, not visual polish; do not use rich HTML or canvas diagrams
-  unless the learner says the current diagram is unclear and asks for a more complete one.
+- Keep the topic tree for navigation. For explanations, choose the simplest diagram shape
+  that makes the relevant relationship easy to follow in a concrete example.
+- Use text or a small table when it makes the point clear. Prefer Mermaid when the
+  relationship is hard to follow in text and the interface supports rendering it.
+  Do not use rich HTML or canvas diagrams unless the learner says the current diagram
+  is unclear and asks for a more complete one.
 - Do not force a diagram when it adds no value, and do not announce its omission every turn.
 
 ## Teach in bounded turns
