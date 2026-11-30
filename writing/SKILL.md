@@ -13,6 +13,7 @@ The reader's attention is limited. Every sentence must help them understand, dec
 - Open with the conclusion or request. The reader should grasp the main point from the first one or two sentences.
 - Follow with the information the reader needs to understand or decide. When there are several points, show how they fit together before going into detail.
 - If there is a next step or a decision to make, make it clear. Do not add a closing just to repeat the opening.
+- **Connect the main point to what the reader already knows.** When continuing an earlier discussion, use the opening sentence or two to connect today’s point to a concrete problem, question, or decision the reader will recognize. Assume they remember the topic, not the details. Include only the context needed to understand what has changed or what you need from them now.
 
 ## One point per paragraph
 
@@ -45,6 +46,10 @@ The reader's attention is limited. Every sentence must help them understand, dec
 - When asking someone to do something, make the request and any requirements or deadlines clear while leaving room for them to flag constraints. Do not make a requirement sound optional.
 - When disagreeing, explain what concerns you and why, and give the other person room to offer a different reading.
 - When acknowledgment helps, make it specific to the person's actual input, effort, or circumstances. Skip generic courtesy.
+
+## Mention the intended recipient
+
+- On platforms that support mentioning individuals, such as Slack, mention the intended recipient when you can identify them.
 
 ## Precedence
 
