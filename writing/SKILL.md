@@ -15,6 +15,13 @@ The reader's attention is limited. Every sentence must help them understand, dec
 - If there is a next step or a decision to make, make it clear. Do not add a closing just to repeat the opening.
 - **Connect the main point to what the reader already knows.** When continuing an earlier discussion, use the opening sentence or two to connect today’s point to a concrete problem, question, or decision the reader will recognize. Assume they remember the topic, not the details. Include only the context needed to understand what has changed or what you need from them now.
 
+## Pair abstract with concrete when explaining
+
+- When explaining a concept, mechanism, or your own project, lead with the abstract, then reinforce with the concrete. Open with the main point in plain words ("in short, ..."), then use the shape: there is concept A, it solves problem B by doing C.
+- Then give one minimal concrete example built from what the reader already knows: a familiar situation, a concept already introduced, or the reader's own work when available. Trace how that specific case is handled under the concept, step by step, so the reader sees the mechanism at work.
+- Always make order and position readable: sequence in time, placement in space, or position among concepts, whichever makes the relationship easiest to follow. Use text or a small table when it makes the point clear, a small ASCII diagram such as `input -> process -> result` for relationships or ripple effects, and Mermaid when the relationship is hard to follow in text and the interface supports rendering it.
+- Include the example and its ordering even when the idea looks trivial to you. What looks trivial to the writer is often not trivial to the reader. For explanations, a minimal concrete example earns its place by definition.
+
 ## One point per paragraph
 
 - Give each paragraph a single point and state it in the first sentence.
