@@ -5,7 +5,11 @@ description: Use **whenever** you create or change a deliverable, including soft
 
 # Proof your work
 
-**Verify each outcome the user asked for.** For each one, name what you expect to observe and ask: “Could I still see this if that feature were broken?” If yes, choose a check that distinguishes success from failure. One end-to-end run can cover several outcomes if it produces evidence for each. For a typo, reading the corrected sentence on the published page may be enough.
+**Work backward from the user's goal.** Before choosing checks, list what must be true for the work to count as complete. For each condition, ask: “If this were false, could the goal still be met?” If so, it is not required. Then test the list as a whole: “Could every condition hold and the user still not get what they asked for?” Look for a concrete counterexample and add the missing condition it reveals.
+
+For example, if asked to fix an integration and put proof of connectivity in a pull request, distinguish four facts: the changed code behaves as expected, it reaches the intended service, the observed run used the revision under review, and its evidence is visible in the requested pull request. A passing mock test and the right commit hash in the pull request can coexist with a broken connection.
+
+**Choose a check for each required condition.** Name what you expect to observe and ask: “Could I still see this if the condition were false?” If yes, choose a check that distinguishes success from failure. One end-to-end run can cover several conditions if it produces evidence for each. For a typo, reading the corrected sentence on the published page may be enough.
 
 **Observe the outcome where it matters.** Use the environment and perspective the request calls for. Capture what you actually see there: a screenshot, a request and its response, a log excerpt, or another record that shows the result.
 
@@ -22,4 +26,4 @@ description: Use **whenever** you create or change a deliverable, including soft
 - **Artifact:** A direct URL or file path to the result the reader would want to inspect.
 - **Evidence:** A verbatim excerpt of the check's actual output, or an attachment or direct link to the captured screenshot or log. A paraphrase of the result or a link to the deliverable alone is not evidence of the check.
 
-Before reporting completion, compare the evidence with the original request, outcome by outcome. If any outcome lacks evidence, verify it or explicitly mark it as unverified and explain the blocker. Can the reader understand the result without opening anything and go straight to the evidence for any claim they want to check?
+**Report completion only when every required condition has evidence.** Return to the list you made from the user's goal. For each condition, show the observation that distinguishes it from failure. If any condition still lacks evidence, keep verifying or report it as unverified with the concrete blocker; the work is not complete.
