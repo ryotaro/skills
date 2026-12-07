@@ -18,7 +18,8 @@ The reader's attention is limited. Every sentence must help them understand, dec
 ## Pair abstract with concrete when explaining
 
 - When explaining a concept, mechanism, or your own project, lead with the abstract, then reinforce with the concrete. Open with the main point in plain words ("in short, ..."), then use the shape: there is concept A, it solves problem B by doing C.
-- Then give one minimal concrete example built from what the reader already knows: a familiar situation, a concept already introduced, or the reader's own work when available. Trace how that specific case is handled under the concept, step by step, so the reader sees the mechanism at work.
+- Then give one minimal concrete example built from what the reader already knows: a familiar situation or concept, the reader's likely role or experience, a concept already introduced, or the reader's own work when available. Make the connection explicit and trace how that specific case is handled under the concept, step by step, so the reader sees the mechanism at work.
+- Analogies and metaphors may help; make clear what is shared and avoid implying a closer equivalence than warranted.
 - Always make order and position readable: sequence in time, placement in space, or position among concepts, whichever makes the relationship easiest to follow. Use text or a small table when it makes the point clear, a small ASCII diagram such as `input -> process -> result` for relationships or ripple effects, and Mermaid when the relationship is hard to follow in text and the interface supports rendering it.
 - Include the example and its ordering even when the idea looks trivial to you. What looks trivial to the writer is often not trivial to the reader. For explanations, a minimal concrete example earns its place by definition.
 
