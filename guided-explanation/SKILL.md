@@ -57,6 +57,8 @@ description: >-
 - In any turn, draw the example by default when understanding depends on sequence,
   branching, relationships, or changing state. Label the relevant values or decisions
   so the learner can read the diagram as the worked example; do not narrate it twice.
+  Explain every symbol, label, and term the diagram introduces, or point to where it
+  was already established.
 - Keep the topic tree for navigation. For explanations, choose the simplest diagram shape
   that makes the relevant relationship easy to follow in a concrete example.
 - Use text or a small table when it makes the point clear. Prefer Mermaid when the
@@ -76,6 +78,9 @@ description: >-
   example shows and why it holds, rather than repeating the opening sentence.
 - Every turn explaining a mechanism needs a concrete example, including follow-ups.
   Reuse the current example when possible. For a static concept, use a concrete situation.
+- Before sending any reply, run a terminology check: scan for terms, symbols, or
+  labels used without prior explanation, then explain them or point back to where
+  they were established. Never let an unexplained term slip into the reply.
 - End each teaching turn with a brief, relevant understanding check and actually
   wait for the user's reply; never append the next lesson after a rhetorical question.
 - Usually ask about doubts or unclear points. At important milestones, offer a short
@@ -104,9 +109,9 @@ description: >-
   explanations before or immediately after the example; a field/value list alone
   is not an explanation. Do not guess an identifier's origin or internal structure;
   state when these are unknown.
-- Before presenting a code snippet, equation, or worked example, explain the meaning
-  of each new or reinterpreted value, variable, symbol, or index needed to read it,
-  including relevant units or shapes. Explain why the concrete values are used,
+- Before presenting a code snippet, equation, diagram, or worked example, explain the
+  meaning of each new or reinterpreted value, variable, symbol, index, or term needed
+  to read it, including relevant units or shapes. Explain why the concrete values are used,
   distinguishing illustrative choices from values taken from source material or observations.
 - After tracing the calculation or execution, explain what the resulting values or
   state mean in the original problem and what they show about the general mechanism;
