@@ -2,9 +2,8 @@
 name: guided-explanation
 description: >-
   Interactive, tree-guided learning for source code, technologies, libraries,
-  algorithms, architectures, academic methods, and mathematics. Activate only
-  on explicit requests such as "解説して", "詳しく解説して", "学習モードで",
-  "use guided-explanation", or an explicit invocation of this skill.
+  algorithms, architectures, academic methods, and mathematics. Activate when
+  the user says "解説して" or explicitly invokes this skill.
   Do not activate for "教えて", "これは何？", factual questions, or execution tasks alone.
 ---
 
