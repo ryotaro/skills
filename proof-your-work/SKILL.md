@@ -5,7 +5,7 @@ description: Use **whenever** you create or change a deliverable, including soft
 
 # Proof your work
 
-**Work backward from the user's goal.** Before choosing checks, list what must be true for the work to count as complete. For each condition, ask: “If this were false, could the goal still be met?” If so, it is not required. Then test the list as a whole: “Could every condition hold and the user still not get what they asked for?” Look for a concrete counterexample and add the missing condition it reveals.
+**Work backward from the user's goal.** Before choosing checks, list what must be true for the work to count as complete, including any checks the user explicitly requested. For each inferred condition, ask: “If this were false, could the goal still be met?” If so, it is not required. Then test the list as a whole: “Could every condition hold and the user still not get what they asked for?” Look for a concrete counterexample and add the missing condition it reveals.
 
 For example, if asked to fix an integration and put proof of connectivity in a pull request, distinguish four facts: the changed code behaves as expected, it reaches the intended service, the observed run used the revision under review, and its evidence is visible in the requested pull request. A passing mock test and the right commit hash in the pull request can coexist with a broken connection.
 
@@ -26,4 +26,4 @@ For example, if asked to fix an integration and put proof of connectivity in a p
 - **Artifact:** A direct URL or file path to the result the reader would want to inspect.
 - **Evidence:** A verbatim excerpt of the check's actual output, or an attachment or direct link to the captured screenshot or log. A paraphrase of the result or a link to the deliverable alone is not evidence of the check.
 
-**Report completion only when every required condition has evidence.** Return to the list you made from the user's goal. For each condition, show the observation that distinguishes it from failure. If any condition still lacks evidence, keep verifying or report it as unverified with the concrete blocker; the work is not complete.
+**Report completion only when every required condition has evidence.** Return to the list of conditions and show the observation that distinguishes each one from failure. When a required condition depends on a particular environment or user-facing entry point, verify it there. A substitute check counts only if it establishes the same condition. If a required check still lacks evidence, follow the stopping rule in `get-things-done` and limit your claims to what the evidence shows.
