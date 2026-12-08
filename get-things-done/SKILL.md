@@ -38,10 +38,10 @@ Break the completion condition into the smallest checkable steps that would achi
 
 Do not abandon the mission while any permitted means remains.
 
-- A failed first attempt requires a second approach, not a status report explaining why it cannot be done.
+- If the first attempt fails, try another permitted approach that can still meet the completion condition.
 - Vary the means: different tools, different sources, different decompositions, smaller reproduction steps, narrower scope probes that still lead back to the full goal.
-- The only legitimate stopping points are: the completion condition is met, or progress is truly blocked by physical impossibility or by permissions explicitly denied to you. "Difficult," "not found yet," "the usual method failed," and "likely out of scope" are not stopping points.
-- If you believe you are blocked, name the blocker, what you tried to get past it, and what permission or input would unblock you. Otherwise keep going.
+- Stop only when the agreed completion condition is met or a concrete barrier prevents further authorized progress. "Difficult," "not found yet," "the usual method failed," and "likely out of scope" are not stopping points.
+- If approval or user input would let you proceed, request it and keep working on any parts that can proceed independently.
 
 ## 4. Verify before declaring done
 
@@ -49,4 +49,5 @@ Never announce completion without checking.
 
 - Re-read the agreed completion condition and confirm each part is satisfied by observable evidence, not by impression.
 - Re-run the check that matters: tests, reproduction steps, file or output inspection, or whatever directly shows the goal state holds.
-- Report done only with that evidence. If any part is unsatisfied, say so plainly and continue working under section 3.
+- Before sending a final report, compare the original request and agreed scope with the work done and the evidence. If a required item is still undone or unverified, return to section 3 while any authorized path remains. Remove an agreed requirement only with the user's explicit agreement.
+- If a required item is blocked, report the task as incomplete. State what you tried and what happened, the specific barrier, and what would unblock it. If even an attempt is not permitted, state the confirmed constraint that prevents it.
