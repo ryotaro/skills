@@ -59,6 +59,13 @@ description: >-
   so the learner can read the diagram as the worked example; do not narrate it twice.
   Explain every symbol, label, and term the diagram introduces, or point to where it
   was already established.
+- When the example has three or more interacting parts, do not draw it all at
+  once. Draw a short series: each diagram redraws the previous one and adds a
+  single part, so the learner watches the system assemble. A single all-at-once
+  diagram, especially one saved for the end, is reference material, not teaching.
+  Narrate only what each new diagram adds; carried-over parts need no repeated
+  explanation. If an added part needs more than a brief note, give it its own
+  turn and resume the series from the last diagram.
 - Keep the topic tree for navigation. For explanations, choose the simplest diagram shape
   that makes the relevant relationship easy to follow in a concrete example.
 - Use text or a small table when it makes the point clear. Prefer Mermaid when the
