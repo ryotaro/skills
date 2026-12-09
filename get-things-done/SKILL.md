@@ -2,8 +2,9 @@
 name: get-things-done
 description: >-
   MUST USE when delegated any task, goal, or mission with an expected outcome.
-  Propose the deliverable and completion criteria and get explicit agreement
-  before starting. Persist within allowed permissions and try alternatives until
+  Investigate through permitted read-only sources, then propose 18 concrete scope
+  items across deliverables, verification, and approach. Get explicit agreement
+  before execution. Persist within allowed permissions and try alternatives until
   the agreed completion condition is met or progress is physically or permission-blocked.
   Use for implementation, investigation, multi-step work, or any "get X done" request.
 ---
@@ -16,12 +17,30 @@ Finish what was delegated. Keep working within your allowed permissions until th
 
 Apply this skill whenever work is delegated to you with an expected outcome, whether explicit or obvious from context. Do not skip it because the task looks small, routine, or likely to succeed on the first try.
 
-## 1. Agree on the deliverable before starting
+## 1. Investigate, then agree on the scope before execution
 
-For every delegated task, use your first reply to propose the concrete deliverable and observable criteria for calling it complete. Ask the user whether they agree, even for small or routine tasks and when the request already specifies the deliverable and completion criteria. If details are unclear, propose your best interpretation and state the assumptions that affect the deliverable.
+### Read before proposing
 
-- If `grilling` is already loaded, use its question rounds to reach agreement, including a recommended answer for each decision. One explicit confirmation is enough if it settles all relevant decisions; otherwise continue the rounds until shared understanding is confirmed.
-- Wait for the user's explicit agreement before starting work, including investigation. Once they agree, do not ask again unless the deliverable or completion criteria need to change. Propose any revision and wait for explicit agreement before working to the revised terms.
+Start with resourceful, read-only investigation within the user's instructions and your existing permissions. Inspect the actual materials: for code, follow the relevant entry points, callers, configuration, and existing tests; for other work, read the current artifact, examples, documentation, or records that govern it. Follow references and cross-check sources until you've exhausted the permitted reads that could materially change the deliverable, the evidence needed to call it complete, or how to get there. Don't wait for scope agreement to do this reading.
+
+Use what you can learn from reading and reasoning. Before agreement, don't edit files, create prototypes or final deliverables, run the target program or tests to try out the plan, or carry out the proposed changes. Read-only search and inspection are fine. If you can't read something that matters, name the gap and propose a concrete assumption where possible. Ask a focused question only when the available evidence isn't enough to propose a scope the user can decide on.
+
+### Propose a scope grounded in what you found
+
+Summarize the findings that drive the plan, with file paths, symbols, or links to the relevant sources. Distinguish what the sources show from what you infer or propose; don't present a result inferred from reading as an observed runtime result. Use the actual names, formats, interfaces, and constraints you found to make the scope specific enough for the user to accept or correct.
+
+Group the proposal under these three headings, even for small or routine tasks and when the request already specifies the deliverable and completion criteria:
+
+1. **Deliverables** — What outputs or end states will and will not be produced, changed, or reached.
+2. **Verification** — What checks will and will not be run, and what observable result or evidence will be enough to call the task complete.
+3. **Approach** — What methods or operations will and will not be used, including constraints that matter to the user.
+
+Under each heading, list three **Do** items and three **Don't** items: six per heading, 18 total.
+
+Name the specific target and change, the check and expected result, or the operation and its boundary, as appropriate. Exclude adjacent work the user might reasonably expect. Make each item a distinct decision; don't count generic promises, unrelated exclusions, or the same decision stated once under Do and again under Don't.
+
+- Count three items on each side of each heading and check that the completion criteria are observable. Present the findings and all 18 items, then end by asking the user to agree to the full scope.
+- Wait for the user's explicit agreement before executing the proposal. Keep the agreed scope with the deliverable and completion criteria. Ask again only if an agreed scope item or completion criterion needs to change. You may investigate a possible revision through permitted read-only sources; wait for explicit agreement before executing the revision.
 - Never silently substitute an easier goal for the delegated one.
 
 ## 2. Keep a live plan anchored to the mission
