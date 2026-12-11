@@ -1,7 +1,7 @@
 ---
 name: unslop-ja
 description: 日本語の返答や原稿から、直訳調・重複・不要な定型句を取り除き、意味と口調を保つ。**ALWAYS** use this **WHENEVER** writing Japanese text.
-disable-model-invocation: true
+disable-model-invocation: false
 ---
 
 # unslop-ja
