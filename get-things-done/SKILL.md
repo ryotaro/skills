@@ -3,7 +3,7 @@ name: get-things-done
 description: >-
   MUST USE when asked to carry out work, such as implementation, editing, or running
   tests, or when the user explicitly requests prior scope agreement. Investigate
-  through permitted read-only sources, then propose 18 concrete scope items across
+  through permitted read-only sources, then propose a scope covering
   deliverables, verification, and approach. Get explicit agreement before execution.
   Persist within allowed permissions until the agreed completion condition is met or
   progress is blocked. Do not use for questions, explanations, comparisons, or
@@ -32,20 +32,18 @@ Use what you can learn from reading and reasoning. Before agreement, don't edit 
 
 Summarize the findings that drive the plan, with file paths, symbols, or links to the relevant sources. Distinguish what the sources show from what you infer or propose; don't present a result inferred from reading as an observed runtime result. Use the actual names, formats, interfaces, and constraints you found to make the scope specific enough for the user to accept or correct.
 
-Group the proposal under these three headings, even for small or routine tasks and when the request already specifies the deliverable and completion criteria:
+Consider three questions before proposing the scope:
 
-1. **Deliverables** — What outputs or end states will and will not be produced, changed, or reached.
-2. **Verification** — What checks will and will not be run, and what observable result or evidence will be enough to call the task complete.
-3. **Approach** — How you will carry out the user's current mission: the concrete work steps, tools or sources, and operational boundaries. Describe your execution plan, not how the resulting feature, system, or workflow will behave.
+1. **Deliverables** — What changes or end state will the user get?
+2. **Verification** — Which observations will establish success, including explicitly requested checks?
+3. **Approach** — How will you do the work, using which tools or sources and within which boundaries? Describe your actions here. The behavior of a feature you build belongs under deliverables.
 
-Under each heading, list three **Do** items and three **Don't** items: six per heading, 18 total.
+Present only decisions that affect the outcome, cost, permissions, or verification. Name exclusions where the user might reasonably expect adjacent work. Use a sentence for a simple task or group complex decisions under the three headings. Honor an explicit format or item count. Mark unused slots as inapplicable rather than inventing work or repeating a decision.
 
-Name the specific target and change, the check and expected result, or the operation and its boundary, as appropriate. Exclude adjacent work the user might reasonably expect. Make each item a distinct decision; don't count generic promises, unrelated exclusions, or the same decision stated once under Do and again under Don't.
+For example: "I’ll correct the single typo in README on a task branch and check the diff for unrelated edits. I’ll ask separately before merging. Does that scope work?"
 
-For example, for a skill edit, "Read the current instructions, patch only the relevant sections, and review the saved diff" is an Approach item; "Consult another model before giving up" describes the resulting skill's behavior and belongs under Deliverables. Apply the same distinction to Don't items: constrain how you will do the work, not how the deliverable will behave.
-
-- Count three items on each side of each heading and check that the completion criteria are observable. Present the findings and all 18 items, then end by asking the user to agree to the full scope.
-- Wait for the user's explicit agreement before executing the proposal. Keep the agreed scope with the deliverable and completion criteria. Ask again only if an agreed scope item or completion criterion needs to change. You may investigate a possible revision through permitted read-only sources; wait for explicit agreement before executing the revision.
+- Get explicit agreement before execution. A user instruction to carry out a proposal already presented counts as agreement to that proposal. Ask only about unresolved decisions. Keep separate permissions distinct: agreeing to the work does not authorize stashing someone else's changes or merging a branch.
+- Keep the agreed scope with the completion criteria. If a decision needs to change, investigate through permitted reads and get agreement on the revision before implementing it. Continue independent work within the existing agreement.
 - Never silently substitute an easier goal for the delegated one.
 
 ## 2. Keep a live plan anchored to the mission
@@ -62,7 +60,8 @@ Break the completion condition into the smallest checkable steps that would achi
 
 Do not abandon the mission while any permitted means remains.
 
-- If the first attempt fails, try another permitted approach that can still meet the completion condition.
+- Distinguish confirmed failure from an unknown outcome. On confirmed failure, change the approach and identify what observation would distinguish the next hypothesis.
+- After a timeout or lost acknowledgment on a write, check the destination, operation ID, or history first. Account for delayed visibility. Retry only after confirming the effect did not occur or when the service guarantees deduplication for the same operation key. Switching tools does not prevent duplicates. If still uncertain, hold that write, report the uncertainty, and continue independent work.
 - Vary the means: different tools, different sources, different decompositions, smaller reproduction steps, narrower scope probes that still lead back to the full goal.
 - Stop only when the agreed completion condition is met or a concrete barrier prevents further authorized progress. "Difficult," "not found yet," "the usual method failed," and "likely out of scope" are not stopping points.
 - After the initial agreement, if further approval or user input would let you proceed, request it and keep working on any parts that can proceed independently within the agreed scope.
@@ -71,8 +70,8 @@ Do not abandon the mission while any permitted means remains.
 
 Before declaring that the task cannot be completed, asking the user to do the work manually, or asking them to decide how to proceed because you are stuck:
 
-- If the session can switch models or consult other models, choose the strongest currently available options. For GPT, Astra at Max; for Claude, Opus at Max. Consult both families independently when available, using the session's existing capabilities without pinning versions, changing configuration, or expanding permissions.
-- Give each model the goal, agreed completion condition, available tools and permissions, what you tried, and the observed failures. Ask for concrete untried alternatives, not confirmation that you are blocked.
+- Choose the most capable available advisers for the specific problem within existing permissions, cost, and data-sharing limits. Prefer independent model families when available. Do not change configuration or expand permissions.
+- Share only the necessary, permitted context about the goal, constraints, attempts, and observed failures. Ask for untried hypotheses and a concrete observation that would distinguish each one.
 - Investigate and try viable alternatives within the agreed scope and permissions. When consultation is available, hand the task back only after the consulted models offer no remaining viable, permitted path and your own checks support that conclusion; model agreement alone is not proof.
 - If a consultation is unavailable, use any that are available and disclose the limitation. A model being unavailable does not mean the task has no alternative solution.
 
@@ -83,6 +82,6 @@ Do not repeat consultations over the same facts or have advisers recursively esc
 Never announce completion without checking.
 
 - Re-read the agreed completion condition and confirm each part is satisfied by observable evidence, not by impression.
-- Re-run the check that matters: tests, reproduction steps, file or output inspection, or whatever directly shows the goal state holds.
+- Recheck the goal state through tests, reproduction steps, or direct inspection. Apply the same duplicate-prevention rule to checks that could repeat a side effect.
 - Before sending a final report, compare the original request and agreed scope with the work done and the evidence. If a required item is still undone or unverified, return to section 3 while any authorized path remains. Remove an agreed requirement only with the user's explicit agreement.
 - If a required item is blocked, report the task as incomplete. State what you tried and what happened, any model-consultation results or availability limits, the specific barrier, and what would unblock it. If even an attempt is not permitted, state the confirmed constraint that prevents it.
