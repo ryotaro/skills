@@ -4,8 +4,8 @@ description: >-
   MUST USE before doing any work in a directory inside a Git repository, including
   read-only investigation and review. Before edits or writes, resolve existing
   tracked changes with the user, then use a task branch and worktree. Commit
-  meaningful attempts, preserve their history, and show the diff before notifying
-  the user and asking in natural language whether to merge into the source branch.
+  meaningful attempts, preserve their history, and verify the proposed merge. Show the diff and
+  request approval in natural language for the exact source and task commits.
 ---
 
 # Working with Git
@@ -65,7 +65,7 @@ If `__worktrees__/` is not already ignored, add `/__worktrees__/` to the reposit
 
 For example, with an updated local `main`, use `git worktree add -b <task-branch> <original-repository-directory>/__worktrees__/<new-worktree> main`.
 
-Run all task editing, tests, and task-branch Git operations inside the task worktree. Move the harness session there when supported; otherwise set the working directory explicitly for every operation. A fresh agent session is not required. Source-branch preparation and the later approved merge run in the source branch's checkout.
+Run all task editing, task tests, and task-branch Git operations inside the task worktree. Use a separate isolated checkout when testing a different merge candidate in section 5. Move the harness session there when supported; otherwise set the working directory explicitly for every operation. A fresh agent session is not required. Source-branch preparation and the later approved merge run in the source branch's checkout.
 
 ## 4. Commit meaningful attempts
 
@@ -83,21 +83,25 @@ Use a short subject and a body when needed. Translate the labels and prose into 
 
 ## 5. Show the result, notify, and ask about merging
 
-At completion, inspect the committed diff against the recorded source branch, show the user the changes and verification results, and provide the task worktree path and a way to inspect the full diff. Check that the task's intended changes are committed. State any remaining failures or unverified outcomes.
+Record the current source and task tip commit IDs together. Confirm all intended changes are committed. Review the task diff and construct the proposed merge from those exact IDs before asking to merge:
 
-Then use the user's configured notification facility, and ask in ordinary natural language whether to merge the task branch into the recorded source branch. Name both branches. Never use the harness's structured question tool, choice buttons, or a yes/no form for this decision: the user must be able to inspect the diff before replying. If notification is unavailable or fails, say so and still ask; do not treat silence as approval.
+- For a fast-forward, use the task tree. Otherwise, use `git merge-tree --write-tree <source-id> <task-id>` or an equivalent isolated merge without changing the source checkout. Stop on conflicts or errors. Never treat a tree printed on a failing exit as a clean merge.
+- Review the difference between the source and candidate trees. A three-dot diff can stay unchanged while the source advances. Run the relevant checks on the candidate, using an isolated checkout for builds or tests. Reuse results only if they cover the same content and relevant environment. Record the tested tree ID, checks, and results alongside the commit pair.
+- Show both branches and commit IDs, the changes, verification results, task worktree path, and a way to inspect the full diff. If required checks fail or cannot be verified, withhold the merge, fix and recheck within scope, or report the blocker.
 
-Always ask this merge question after a completed change task, even when the task did not explicitly request a merge. A read-only task has nothing to merge. Wait for explicit approval; if declined, leave the committed work available without repeatedly asking.
+Then use the user's configured notification facility, and ask in ordinary natural language whether to merge the task branch into the recorded source branch. Name both branches and identify the reviewed commits. Never use the harness's structured question tool, choice buttons, or a yes/no form for this decision: the user must be able to inspect the diff before replying. If notification is unavailable or fails, say so and still ask; do not treat silence as approval.
+
+Always ask this merge question after a completed change task with a verified candidate, even when the task did not explicitly request a merge. A read-only task has nothing to merge. Wait for explicit approval; if declined, leave the committed work available without repeatedly asking.
 
 ## 6. Merge only after approval
 
-Recheck the task branch, source branch, and target checkout before merging. If the reviewed changes have changed, show the new diff and ask again. If the target has uncommitted tracked changes, stop and ask how to handle them. Do not overwrite untracked files.
+Immediately before merging, confirm the target checkout is on the recorded source branch and both tips match the approved commit IDs. If either moved, invalidate approval even if the task diff is unchanged. Repeat section 5 for the new pair, show what changed and the new results, and obtain fresh approval before merging. If the target has uncommitted tracked changes, stop and ask how to handle them. Do not overwrite untracked files.
 
-Merge the task branch into the recorded source branch with a normal merge, allowing fast-forward when possible. Preserve all trial-and-error commits; do not squash or rebase. If Git will create a merge commit, supply a message that includes the three required points in the user's language.
+Merge the approved task commit by ID into the recorded source branch with a normal merge, allowing fast-forward when possible. Preserve all trial-and-error commits; do not squash or rebase. If Git will create a merge commit, supply a message that includes the three required points in the user's language.
 
 If conflicts occur, stop, report the affected files and the in-progress merge state, and ask how to resolve them. Approval to merge does not authorize automatic conflict resolution, discarding changes, or automatically aborting the merge.
 
-After a successful merge, verify that the task branch's tip is included in the source branch and inspect the resulting status. Report the result. Do not push, delete branches, or remove worktrees unless separately requested. A stash made during preparation must remain accounted for; report its location and do not silently drop or reapply it.
+After merging, verify that the approved task commit is included in the source branch, compare `git rev-parse HEAD^{tree}` with the tested tree ID, and inspect status. If the result differs, report the mismatch and stop without pushing or resetting. Otherwise report the result. Do not push, delete branches, or remove worktrees unless separately requested. A stash made during preparation must remain accounted for; report its location and do not silently drop or reapply it.
 
 ## Installation
 
