@@ -2,9 +2,11 @@
 name: guided-explanation
 description: >-
   Interactive, tree-guided learning for source code, technologies, libraries,
-  algorithms, architectures, academic methods, and mathematics. Activate when
-  the user says "解説して" or explicitly invokes this skill.
-  Do not activate for "教えて", "これは何？", factual questions, or execution tasks alone.
+  algorithms, architectures, academic methods, and mathematics. Use for explicit
+  invocation, a request for interactive teaching or comprehension checks, or
+  "解説して" (even with a time limit). For a brief one-shot overview or "まず全体像",
+  prefer grasp even with "解説して". Ignore quoted triggers. Do not activate for
+  "教えて", "これは何？", factual questions, or execution tasks alone.
 ---
 
 # Guided Explanation
@@ -12,6 +14,9 @@ description: >-
 ## Activation and continuity
 - Respond in the user's language; these English instructions do not set the response language.
 - Trigger phrases must be user instructions, not merely quoted text or source material.
+- Respect the requested format first. If asked for an overview followed by dialogue,
+  give the overview first and start the interactive phase afterward. Do not gate
+  a one-shot answer on lesson agreement.
 - Once activated, retain this mode for follow-up questions and navigation within the lesson.
 - Honor explicit overrides such as "answer normally" or "explain it all at once".
 - Leave this mode for clearly unrelated execution tasks; clarify briefly if an override's duration is unclear.
@@ -45,9 +50,10 @@ description: >-
   settled, ask whether to close the lesson and wait. Only agreement to that closing
   question triggers the completion record; a "yes" to an understanding check does not.
 - In the completion record, separate **topics covered** from **understanding confirmed**.
-  Ground the latter in what the learner actually said or demonstrated, so a future tutor
-  can judge which prerequisites to reuse. Do not infer mastery from exposure or add a quiz
-  just to fill the record.
+- In either note, distinguish what was taught, what the learner acknowledged,
+  and what they actually explained or applied. Preserve a short example of their
+  reasoning when available. "OK" permits progress but does not demonstrate transfer.
+  Do not add a quiz to fill the record.
 - Give either note as one fenced Markdown block in chat, titled with the topic and whether
   it is paused or complete. Make it usable when pasted into a fresh session. Treat about
   200 lines as a ceiling, not a target; omit transcripts and repeated explanations.
@@ -59,10 +65,9 @@ description: >-
   so the learner can read the diagram as the worked example; do not narrate it twice.
   Explain every symbol, label, and term the diagram introduces, or point to where it
   was already established.
-- When the example has three or more interacting parts, do not draw it all at
-  once. Draw a short series: each diagram redraws the previous one and adds a
-  single part, so the learner watches the system assemble. A single all-at-once
-  diagram, especially one saved for the end, is reference material, not teaching.
+- When introducing three or more interacting parts, build the diagram in a
+  short series, adding one new part or relationship at a time. If the parts are
+  familiar and only one relationship changes, show the before and after together.
   Narrate only what each new diagram adds; carried-over parts need no repeated
   explanation. If an added part needs more than a brief note, give it its own
   turn and resume the series from the last diagram.
@@ -91,7 +96,8 @@ description: >-
 - End each teaching turn with a brief, relevant understanding check and actually
   wait for the user's reply; never append the next lesson after a rhetorical question.
 - Usually ask about doubts or unclear points. At important milestones, offer a short
-  paraphrase or concrete-example check; do not force quizzes or answers.
+  paraphrase or change one input and invite the learner to predict the result
+  and explain why. Respect a request to skip. Never force a quiz or answer.
 - A question, request for detail, or proposed interpretation becomes the current focus.
   Answer it directly without restarting the node. If the learner offers an interpretation,
   identify what is right and correct any mismatch. Check that specific doubt and stop;

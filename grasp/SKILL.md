@@ -1,11 +1,16 @@
 ---
 name: grasp
-description: Explain the big picture of a paper, algorithm, codebase, pull request, product, business concept, or other topic in five minutes using What, Why, and How. Use when the user wants a quick overview or asks to get the big picture first, regardless of language. Do not use for standalone reviews or in-depth interactive learning.
+description: >-
+  Give a quick What, Why, How overview of a topic in one reply, in any language.
+  Prefer this for a brief one-shot overview or "まず全体像" even with "解説して".
+  For step-by-step dialogue or comprehension checks, use guided-explanation.
+  A time limit alone with "解説して" defaults to guided-explanation. Ignore quoted
+  triggers. Do not use for standalone reviews.
 ---
 
 # grasp
 
-Help a reader new to the topic explain in their own words what it is for and how its parts work together. Give the full overview in the first reply. Keep it short enough to read in about five minutes at a normal pace in the user's language. Do not pad a shorter answer or break the overview into turns to check comprehension.
+Help a reader new to the topic explain in their own words what it is, why it matters, and how it works. Give the full overview in the first reply. If the user also wants interactive study afterward, reserve the dialogue for the next phase. Keep it short enough to read in about five minutes at a normal pace in the user's language. Do not pad a shorter answer or break the overview into turns to check comprehension.
 
 Reply in the language the user is using. The language of this skill or the source material does not determine the reply language.
 
@@ -16,11 +21,11 @@ Reply in the language the user is using. The language of this skill or the sourc
 
 ## Structure the reply
 
-1. **What — In one sentence:** Say what it is without relying on jargon alone. Lead with the abstract in plain words ("in short, ..."), then use the fixed shape: there is concept A, it solves problem B by doing C.
-2. **Why — Why it matters:** Explain what problem it solves, why it exists, or why it matters.
+1. **What — In one sentence:** State the general idea in plain words. For a design, describe the problem and how the design solves it. For a phenomenon or failure, describe the conditions and effect without inventing a purpose.
+2. **Why — Why it matters:** Explain why the problem or effect matters to this reader.
 3. **How — How it works:** Do more than list the main parts. Show what connects to what and how a change in one part affects the others. Then reinforce with the concrete: show how a specific case is handled under the concept, step by step.
 
-Always pair the abstract with the concrete. Build one minimal example that is just enough to understand the idea, using the anchored known concept. Trace how that example is processed under the concept so the reader can see the mechanism at work, then return to the general point the example demonstrates.
+Always pair the abstract with the concrete. Build one minimal example that is just enough to understand the idea, using the anchored known concept. Trace how that example is processed under the concept so the reader can see the mechanism at work, then return to the general point the example demonstrates. Make it clear which change to the example would alter the outcome.
 Always make order and position readable. Show sequence in time, placement in space, or position among concepts, whichever makes the relationship easiest to follow. Choose the shortest way that keeps this clear: a timeline when order matters, a small ASCII diagram such as `input -> process -> result` when relationships or ripple effects matter, or a small table when states or options matter. Prefer Mermaid when the relationship is hard to follow in text and the interface supports rendering it.
 Include the concrete example and its ordering even when the idea looks trivial. What looks trivial to the writer is often not trivial to the reader. Keep the example minimal so the whole reply still fits the five-minute limit.
 If you use an analogy, show what corresponds to what and briefly say where it breaks down if that would change the takeaway.
