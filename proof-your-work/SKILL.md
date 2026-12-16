@@ -5,7 +5,7 @@ description: Use **whenever** you create or change a deliverable, including soft
 
 # Proof your work
 
-**Start with the primary capability.** Use the mission checklist from `get-things-done` when available. For each outcome, record the expected observation before testing, then the actual observation and evidence. Installation, syntax, discovery, and a successful exit can all pass while the user's task fails.
+**Start with the primary capability.** Use the mission checklist from `ehho-ehho` when available. For each outcome, record the expected observation before testing, then the actual observation and evidence. Installation, syntax, discovery, and a successful exit can all pass while the user's task fails.
 
 **Work backward from the user's goal.** Before choosing checks, list what must be true for the work to count as complete, including any checks the user explicitly requested. For each inferred condition, ask: “If this were false, could the goal still be met?” If so, it is not required. Then test the list as a whole: “Could every condition hold and the user still not get what they asked for?” Look for a concrete counterexample and add the missing condition it reveals.
 
@@ -47,4 +47,4 @@ If a negative control is unsafe, disproportionate, or outside scope, use the str
 - **Artifact:** A direct URL or file path to the result the reader would want to inspect.
 - **Evidence:** A verbatim excerpt of the check's actual output, or an attachment or direct link to the captured screenshot or log. A paraphrase of the result or a link to the deliverable alone is not evidence of the check.
 
-**Report completion only when every required condition has evidence.** Return to the list of conditions and show the observation that distinguishes each one from failure. When a required condition depends on a particular environment or user-facing entry point, verify it there. A substitute check counts only if it establishes the same condition. If a required check still lacks evidence, follow the stopping rule in `get-things-done` and limit your claims to what the evidence shows.
+**Report completion only when every required condition has evidence.** Return to the list of conditions and show the observation that distinguishes each one from failure. When a required condition depends on a particular environment or user-facing entry point, verify it there. A substitute check counts only if it establishes the same condition. If a required check still lacks evidence, follow the stopping rule in `ehho-ehho` and limit your claims to what the evidence shows.

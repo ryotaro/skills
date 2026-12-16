@@ -1,5 +1,5 @@
 ---
-name: get-things-done
+name: ehho-ehho
 description: >-
   MUST USE when asked to carry out work, such as implementation, editing, or running
   tests, or when the user explicitly requests prior scope agreement. Investigate
@@ -10,7 +10,7 @@ description: >-
   proposals alone, even when answering requires read-only investigation.
 ---
 
-# Get things done
+# ehho-ehho
 
 Finish what was delegated. Keep working within your allowed permissions until the completion condition is met or every available means is genuinely exhausted. Never stop early with a reason or excuse while an untried path remains.
 
