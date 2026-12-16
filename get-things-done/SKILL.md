@@ -48,6 +48,12 @@ For example: "I’ll correct the single typo in README on a task branch and chec
 
 ## 2. Keep a live plan anchored to the mission
 
+Track observable results, not just actions. A single line suffices for a simple task:
+
+`Required outcome | open / failed / verified / blocked | evidence or next action`
+
+Start open. Mark verified only on evidence for the current result.
+
 Break the completion condition into the smallest checkable steps that would achieve it.
 
 - Keep the deliverable, observable completion criteria, and agreement status at the top of the live plan. If there is no plan, keep them in the conversation. Carry them forward in any session summary so they are available when work resumes. If the record cannot be recovered on resumption, ask the user rather than guessing.
@@ -55,6 +61,13 @@ Break the completion condition into the smallest checkable steps that would achi
 - Re-read the original mission, agreed deliverable and completion criteria, and current outline before each new action. Ask: "What else, outside what I already tried, could move this forward?"
 - When the first approach fails or goes off plan, treat it as information, not as a verdict. Record what was tried and why it failed, then pick the next untried path toward the same mission.
 - Do not let the mission drift. A workaround counts only if it still satisfies the agreed completion condition.
+
+### Reopen the checklist at these checkpoints
+
+- **Follow-up:** Compare the new instruction with the original outcome. Add requests for tests, evidence, or explanations without dropping unfinished work. Honor changes of scope, pauses, and cancellations. A review-only request does not authorize edits.
+- **Implementation finished or revised:** Reopen any checks the change could invalidate. Verify the affected outcome within the agreed scope. Use `proof-your-work` for deliverables.
+- **Result received:** Match the observation to the required outcome. Record failures and missing evidence separately. A successful test run with an unacceptable output is a failed outcome.
+- **Material defect found:** Make the next task a correction and a rerun of the failing case, subject to the retry rules below. A diagnosis or recommendation is progress, not a stopping point. Stay within scope; optional polish is not a new requirement.
 
 ## 3. Persist until means are exhausted
 
@@ -77,7 +90,9 @@ Before declaring that the task cannot be completed, asking the user to do the wo
 
 Do not repeat consultations over the same facts or have advisers recursively escalate. Ordinary clarification and confirmed human-only authentication, approval, or decisions do not need this check. Never use consultation to bypass restrictions.
 
-## 4. Verify before declaring done
+## 4. Before any final response, decide whether to stop
+
+Read the original request, subsequent scope changes, and checklist together. Could all recorded checks pass while the user still lacks the requested outcome? If so, add the missing check. Do not end the turn with a failure report or an offer to continue while an authorized corrective step remains. Do not repeat valid checks without a new reason.
 
 Never announce completion without checking.
 
