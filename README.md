@@ -1,6 +1,6 @@
 # Agent skills
 
-I'm Ryotaro. I work with agents to ship code, untangle drafts, and get through the rest of my day at the keyboard. When a way of working saves me time, I turn it into a skill so I don't have to explain it twice. **Steal my habits.**
+I've poured the best of what's worked for me in IT into these agent skills. I use them to ship reliable software, write briefs that turn a discussion into a decision, and get up to speed fast on unfamiliar systems and the businesses they serve. **Steal my habits.**
 
 Each skill lives in its own directory. Open its `SKILL.md` to see when it applies and how to use it.
 
