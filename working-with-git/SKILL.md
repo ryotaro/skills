@@ -14,7 +14,8 @@ Protect existing work, isolate changes, and keep a faithful record of attempts.
 
 ## Language and activation
 
-- Use the user's language for replies, questions, progress reports, and Git-related prose, including commit and merge messages. This skill's English text does not choose the working language. Keep Git commands, paths, and identifiers unchanged.
+- Use the user's language for replies, questions, and progress reports. Keep Git commands, paths, and identifiers unchanged.
+- Write commit messages in English unless another language is explicitly requested. This applies to the subject and body of every commit, including merge commits.
 - Load this skill before any task inside a Git repository, including work started in a subdirectory or linked worktree. Read-only investigation and review may proceed without cleaning the checkout or creating a worktree.
 - Apply the write workflow before editing code, documents, skills, or settings, or running commands that write into the checkout, such as generators and tests that produce files.
 - On a continuation of the same task, reuse its recorded branch and worktree. Expected changes from that task are not pre-existing changes that require repeated approval. Ask about unexpected changes from another task or actor.
@@ -79,7 +80,7 @@ Every commit message, including a merge commit, must state all three:
 2. **Changes:** What was changed.
 3. **Problem addressed:** What the changes resolve or are intended to resolve; explicitly state unresolved outcomes or failed checks.
 
-Use a short subject and a body when needed. Translate the labels and prose into the user's language. Do not silently amend, squash, or rebase to tidy the history.
+Use a short subject and a body when needed. Do not silently amend, squash, or rebase to tidy the history.
 
 ## 5. Show the result, notify, and ask about merging
 
@@ -97,7 +98,7 @@ Always ask this merge question after a completed change task with a verified can
 
 Immediately before merging, confirm the target checkout is on the recorded source branch and both tips match the approved commit IDs. If either moved, invalidate approval even if the task diff is unchanged. Repeat section 5 for the new pair, show what changed and the new results, and obtain fresh approval before merging. If the target has uncommitted tracked changes, stop and ask how to handle them. Do not overwrite untracked files.
 
-Merge the approved task commit by ID into the recorded source branch with a normal merge, allowing fast-forward when possible. Preserve all trial-and-error commits; do not squash or rebase. If Git will create a merge commit, supply a message that includes the three required points in the user's language.
+Merge the approved task commit by ID into the recorded source branch with a normal merge, allowing fast-forward when possible. Preserve all trial-and-error commits; do not squash or rebase. If Git will create a merge commit, supply a message that includes the three points required in section 4.
 
 If conflicts occur, stop, report the affected files and the in-progress merge state, and ask how to resolve them. Approval to merge does not authorize automatic conflict resolution, discarding changes, or automatically aborting the merge.
 
