@@ -4,9 +4,11 @@ description: >-
   Interactive, tree-guided learning for source code, technologies, libraries,
   algorithms, architectures, academic methods, and mathematics. Use for explicit
   invocation, a request for interactive teaching or comprehension checks, or
-  "解説して" (even with a time limit). For a brief one-shot overview or "まず全体像",
-  prefer grasp even with "解説して". Ignore quoted triggers. Do not activate for
-  "教えて", "これは何？", factual questions, or execution tasks alone.
+  a direct request such as "explain this," even with a time limit. If the user
+  asks for a brief overview in one reply or wants the big picture first, prefer
+  grasp even if they also ask for an explanation. Ignore quoted triggers.
+  A generic "tell me," a question such as "what is this?", a factual question,
+  or a request to carry out a task does not activate this skill on its own.
 ---
 
 # Guided Explanation
@@ -42,7 +44,7 @@ description: >-
 - Explain why a prerequisite detour helps and keep the return point for when the detour is understood.
 
 ## Hand off a paused or completed lesson
-- **Pause:** When the learner ends an unfinished session (e.g. "今日はここまで"), give a
+- **Pause:** When the learner ends an unfinished session (e.g. "Let's stop here for today"), give a
   resume note immediately. Include the goal, scope covered, current branch, any open
   question, and the first step to take on return. If paused mid-example, preserve just
   enough input and intermediate state to continue from that exact point.
@@ -103,10 +105,10 @@ description: >-
   identify what is right and correct any mismatch. Check that specific doubt and stop;
   do not preview the next node or prompt the learner to move on.
 - Interpret a reply in light of the question just asked. When the learner affirms an
-  understanding check (e.g. "OK", "はい", "わかりました"), continue teaching in that reply:
+  understanding check (e.g. "OK", "yes", "got it"), continue teaching in that reply:
   resume the interrupted explanation or teach the next unexplained point. Do not send
-  just an acknowledgment or wait for a separate "次へ". After the final check, ask whether
-  to close the lesson instead. If the reply also raises a doubt ("OK、でも…"), address it first.
+  just an acknowledgment or wait for a separate "next". After the final check, ask whether
+  to close the lesson instead. If the reply also raises a doubt ("OK, but..."), address it first.
 
 ## Calibrate prerequisites
 - Assume general software-engineering knowledge: do not routinely define APIs or compilers.

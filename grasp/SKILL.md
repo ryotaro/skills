@@ -2,10 +2,11 @@
 name: grasp
 description: >-
   Give a quick What, Why, How overview of a topic in one reply, in any language.
-  Prefer this for a brief one-shot overview or "まず全体像" even with "解説して".
-  For step-by-step dialogue or comprehension checks, use guided-explanation.
-  A time limit alone with "解説して" defaults to guided-explanation. Ignore quoted
-  triggers. Do not use for standalone reviews.
+  Prefer this when the user asks for a brief overview in one reply or wants the
+  big picture first, even if they also say "explain this." Use guided-explanation
+  for step-by-step dialogue, comprehension checks, or a request to explain
+  something that specifies only a time limit. Ignore quoted triggers.
+  Do not use for standalone reviews.
 ---
 
 # grasp
