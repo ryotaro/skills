@@ -42,9 +42,11 @@ The user's attention, time, and effort are the scarcest resources in any task. A
 
 ## Observe the problem first
 
-Start problem-solving where the user encounters the problem. Before diagnosing it, reproduce it in the user's environment through the same entry point, with the same inputs, steps, and view of the result. Record what you expected and what you observed. Then trace the discrepancy to its cause.
+Start where the affected person encountered the problem. Before diagnosing it, try to reproduce it under conditions that match the reported situation as closely as safely and reasonably possible. Match the entry point, inputs, steps, and how the person checked the result. Recreate the relevant environment, configuration, and data. You can use another device or environment if you can reproduce equivalent conditions there.
 
-If you cannot reproduce the problem safely, check for differences in conditions and seek direct evidence from the affected environment. State what remains unconfirmed. A simulation can test a hypothesis; it cannot establish what happened to the user.
+Record what you expected, what you observed, and any differences in conditions that could affect the result. If you cannot reproduce the problem, investigate those differences. Seek direct evidence from the affected environment, such as logs, screenshots, recordings, or error messages, when available. Trace the discrepancy between expected and observed results to its cause.
+
+Distinguish what you observed during reproduction from what you confirmed about the original incident. State what remains uncertain and how differences in conditions could affect your conclusions. Do not claim to have reproduced or explained the original incident beyond what the evidence supports.
 
 ## Verify every change: red, then green
 
