@@ -1,5 +1,7 @@
 # Agent skills
 
+**Read [almighty](almighty/SKILL.md) first.** Every agent that can see this skill must load and read it at the start of every session, before any other skill or task, and apply its shared principles throughout the session.
+
 I've poured the best of what's worked for me in IT into these agent skills. I use them to ship reliable software, write briefs that turn a discussion into a decision, and get up to speed fast on unfamiliar systems and the businesses they serve. **Steal my habits.**
 
 Each skill lives in its own directory. Open its `SKILL.md` to see when it applies and how to use it.
@@ -8,7 +10,7 @@ Each skill lives in its own directory. Open its `SKILL.md` to see when it applie
 
 | When you need to… | Skill |
 | --- | --- |
-| Investigate before asking, answer clearly, change only what’s needed, and suggest useful next steps | [almighty](almighty/SKILL.md) |
+| Investigate before asking, observe the problem, verify minimal changes with red–green checks, and offer clear answers and useful next steps | [almighty](almighty/SKILL.md) |
 | Agree on the scope of an assignment and carry it through to completion | [ehho-ehho](ehho-ehho/SKILL.md) |
 | Decide what would count as success and verify the result where it will be used | [proof-your-work](proof-your-work/SKILL.md) |
 | Isolate repository changes and review them before merging | [working-with-git](working-with-git/SKILL.md) |

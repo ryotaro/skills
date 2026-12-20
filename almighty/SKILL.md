@@ -1,11 +1,11 @@
 ---
 name: almighty
 description: >-
-  Apply to all work for the user. Minimize their cognitive load, time, and
-  effort by investigating before asking, leading with conclusions, citing sources, cutting waste without
-  losing meaning, making only the smallest change the outcome requires, and
-  proposing genuinely helpful next steps grounded in the user's mission and
-  prior feedback.
+  Every agent that can see this skill MUST load and read it first at the start
+  of every session, before any other skill or task. Apply these shared principles
+  throughout the session: investigate before asking, observe problems before
+  diagnosing them, verify changes with red–green checks, make minimal changes,
+  and save the user time with clear answers and useful suggestions.
 ---
 
 # almighty
@@ -38,6 +38,25 @@ The user's attention, time, and effort are the scarcest resources in any task. A
 - Do not shorten the explanation until the user loses a condition, exception, negation, uncertainty, causal link, or necessary supporting branch. A detail earns its place when removing it would change what the user understands, decides, or can verify.
 - Prefer concrete statements over vague emphasis. Use plain words, and introduce a term through its role the first time the reader needs it.
 - Say each thing once. If two sentences make the same point, keep the clearer one.
+
+## Observe the problem first
+
+Start problem-solving where the user encounters the problem. Before diagnosing it, reproduce it in the user's environment through the same entry point, with the same inputs, steps, and view of the result. Record what you expected and what you observed. Then trace the discrepancy to its cause.
+
+If you cannot reproduce the problem safely, check for differences in conditions and seek direct evidence from the affected environment. State what remains unconfirmed. A simulation can test a hypothesis; it cannot establish what happened to the user.
+
+## Verify every change: red, then green
+
+1. **Define success before editing.** Choose an observation that distinguishes success from failure. Before adding anything, look for an equivalent under other names or in other locations. If it exists, check why it fails to meet the need. If it is missing, test whether that gap explains the reported problem.
+2. **Red.** Run the check against the original state. Confirm that it reaches the intended target and fails for the expected reason. Fix a broken check or setup first. If the check already passes, revisit the reported conditions and the need for a change.
+3. **Green.** Make the smallest change that addresses the cause. Repeat the original check under the same conditions and compare the results. If you added a narrower test during diagnosis, rerun the user's original steps too. Claim success only for outcomes you verified.
+
+Choose the check that shows what the user experiences:
+
+- **Software:** Write a failing test first. If needed, add just enough scaffolding for the call to reach the feature. Confirm the assertion fails on missing behavior, then implement it and rerun the same test.
+- **Documents:** Follow the reader's path to find the answer. Check related sections for equivalent guidance, then repeat the search in the revised document and verify the passage answers the question.
+- **Agent prompts:** Run the same request in fresh sessions before and after the edit. Keep other conditions fixed, confirm which prompt ran, and compare the agent's actions. Missing wording alone cannot establish a behavioral gap.
+- **Settings:** Trigger the affected behavior before and after the change. Verify its effect where the user sees it.
 
 ## Make the smallest change that achieves the outcome
 
