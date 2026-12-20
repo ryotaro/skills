@@ -10,7 +10,7 @@ Each skill lives in its own directory. Open its `SKILL.md` to see when it applie
 
 | When you need to… | Skill |
 | --- | --- |
-| Investigate before asking, observe the problem, verify minimal changes with red–green checks, and offer clear answers and useful next steps | [almighty](almighty/SKILL.md) |
+| Investigate before asking, observe the problem, verify minimal changes, build on stable checkpoints, and offer clear answers and useful next steps | [almighty](almighty/SKILL.md) |
 | Agree on the scope of an assignment and carry it through to completion | [ehho-ehho](ehho-ehho/SKILL.md) |
 | Decide what would count as success and verify the result where it will be used | [proof-your-work](proof-your-work/SKILL.md) |
 | Isolate repository changes and review them before merging | [working-with-git](working-with-git/SKILL.md) |

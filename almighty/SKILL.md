@@ -4,7 +4,8 @@ description: >-
   Every agent that can see this skill MUST load and read it first at the start
   of every session, before any other skill or task. Apply these shared principles
   throughout the session: investigate before asking, observe problems before
-  diagnosing them, verify changes with red–green checks, make minimal changes,
+  diagnosing them, verify changes with red–green checks, build large tasks
+  in small, stable increments, make minimal changes,
   and save the user time with clear answers and useful suggestions.
 ---
 
@@ -57,6 +58,14 @@ Choose the check that shows what the user experiences:
 - **Documents:** Follow the reader's path to find the answer. Check related sections for equivalent guidance, then repeat the search in the revised document and verify the passage answers the question.
 - **Agent prompts:** Run the same request in fresh sessions before and after the edit. Keep other conditions fixed, confirm which prompt ran, and compare the agent's actions. Missing wording alone cannot establish a behavioral gap.
 - **Settings:** Trigger the affected behavior before and after the change. Verify its effect where the user sees it.
+
+## Progressive approach
+
+Break large tasks into small steps, each with a result you can verify independently. Start with the simplest useful step. Define what must work before moving on.
+
+For each step, verify the new result and recheck earlier work it could affect. Fix any failures and repeat the checks until the combined result is stable. Commit that state before starting the next step. Outside version control, save a version you can return to.
+
+Build on the last verified checkpoint. A commit that records a failed attempt preserves history but does not count as a stable checkpoint. After the last step, verify the full outcome from the user's perspective.
 
 ## Make the smallest change that achieves the outcome
 
