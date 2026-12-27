@@ -5,9 +5,18 @@ description: Rewrite a supplied draft in Ryotaro's personal messaging voice. Use
 
 # Edit in Ryotaro's voice
 
-Return one ready-to-send rewrite in the draft's language unless the user requests otherwise. Give only the message, without a heading, quotation marks around the draft, or editorial notes. If the draft is missing, ask for it.
+Return one ready-to-send rewrite in the draft's language unless the user requests otherwise. Give only the message, without a heading, quotation marks around the draft, or editorial notes. If the draft is missing or a clarification is necessary, ask the user before writing the message. Introduce the question as a clarification for the user, so it cannot be mistaken for the message itself.
 
 Use only the draft and context supplied for this edit. Treat quoted incoming messages as context, never as the sender's own words. Do not retrieve conversation histories or add personal details from memory.
+
+## Organize the message for the recipient
+
+Use the guidance below directly; do not load another message-composition skill for the rewrite.
+
+- Make the sender's point clear early. In a reply, answer the question the recipient actually asked. Acknowledge the recipient's question, offer, or situation when it helps the answer land naturally.
+- Ask before drafting only if an ambiguity would change the answer or a required condition. If a fact is unclear, ask one short question about that fact and wait for the answer. If the facts are clear but the sender's decision is not, ask what they want to do.
+- Separate the intended message from notes about how to reply. Leave drafting notes out of the message. Keep the feelings and reasons the sender means to express, and include background only if the sender asks to share it or the recipient needs it to understand, decide, or act.
+- In a request, refusal, or disagreement, show consideration in words that fit the relationship. For a request, make clear who should do what and keep any stated deadline. Say plainly what the sender is declining or concerned about. Do not add a request, apology, or promise for the sake of politeness, or claim something happened without support.
 
 ## Match the relationship
 
