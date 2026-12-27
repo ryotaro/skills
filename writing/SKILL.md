@@ -35,10 +35,18 @@ The reader's attention is limited. Every sentence must help them understand, dec
 - Introduce a term through its role before relying on it. Internal names explain little to someone outside the team.
 - Do not open with side issues, methods, or history. Bring them in only after the reader knows why they matter.
 
-## Keep only what earns its place
+## Revise the full draft before sharing
 
-- Remove a sentence if losing it would not change the reader's understanding, decision, or action.
-- Say each thing once.
+Always reread the finished draft. Minimize the reader's effort:
+
+1. For each sentence, look for a shorter, natural way to say the same thing. Combine sentences only when that makes the point clearer.
+2. Cut repetition. Remove words, modifiers, clauses, sentences, or paragraphs if doing so leaves the reader's understanding, decision, and action unchanged.
+3. Reread and repeat until further cuts or rewrites would sacrifice clarity, meaning, or tone. Keep the context, examples, evidence, and qualifications the reader needs.
+
+Judge by purpose, not medium. Revise explanations and reports even when addressed to someone specific. Only direct correspondence, such as a request or reply, is exempt from this pass. Preserve the tone and courtesy appropriate to the recipient.
+
+## Preserve meaning in every edit
+
 - Before cutting or rephrasing conditions, check a boundary case. Would the reader make the same decision at the exact threshold? Preserve negation, exceptions, obligations, and the scope of verified claims.
 
 ## Answer "so what?" before it is asked
