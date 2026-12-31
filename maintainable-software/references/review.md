@@ -9,6 +9,7 @@ Review the final state against the original request. Inspect the complete change
 - Check cohesion, dependency direction, predictable effects and reversibility. Follow types alone through nested parameters and results. Check runtime validation at trust boundaries.
 - Identify the defect each added test catches. Check mutation evidence for critical rules, tier omissions and untested risks. Inspect exclusions, suppressions and configuration changes for weakened safeguards. Never lower strictness to pass. Keep legitimate exceptions narrow and evidenced.
 - Follow the setup and operating instructions without conversation history. Check changed commands, examples and design explanations. After corrections repeat affected checks and review the final diff again.
+- For each new program, locate its manifest, typed source, strict checker configuration and combined check command. Run that command and confirm it checks the actual files. Missing project infrastructure is a failed requirement even if sample output is correct.
 
 ## Independent review
 

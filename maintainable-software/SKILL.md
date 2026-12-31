@@ -28,6 +28,16 @@ Apply the same standard to retained helpers and small programs. Scale down the s
 
 Follow explicit project and language rules, including stricter checks. Investigate apparent conflicts and ask about unresolved trade-offs. Existing shortcuts do not establish policy. Apply these requirements even when no specialized guidance exists.
 
+## Before writing a retained program
+
+Classify each deliverable by its intended use. A recurring job needs a project even when developed in a temporary workspace. An adjacent legacy project does not dictate a new project's language.
+
+**Set up the project before writing the first feature.** Where the requested runtime has both a plain scripting language and a statically typed source variant, use the typed variant for new source unless explicit constraints rule it out. Comments on untyped source alone cannot satisfy this requirement.
+
+1. Create or reuse a package manifest even with zero runtime dependencies. Declare the runtime, development tools, entry point and repeatable operations.
+2. Enable strict static checking of source and tests. Wire it into the single check command along with analysis, format checks and applicable test tiers. Demonstrate that a temporary type mismatch fails the check, then remove it.
+3. Verify a clean setup. If tools are missing, try permitted local or declared project dependencies. If still blocked, identify the missing prerequisite and report BLOCKED. Never silently fall back to a loose script.
+
 ## Work in verified increments
 
 1. **Start from the intended outcome.** Define an observable acceptance check. Trace the entry point, callers, affected dependencies, similar implementations, types, tests and conventions. Establish the starting check results and protect existing work. Resolve facts locally. Make reversible low-impact choices; confirm ambiguous business rules and obtain authorization before irreversible operations.

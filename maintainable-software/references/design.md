@@ -4,7 +4,7 @@ Before coding, sketch the path from the caller to the observable result. Identif
 
 ## Establish a reproducible project
 
-- Reuse existing project infrastructure. For a new tool, declare the runtime, versions, development and runtime dependencies, and reproducible resolution in the ecosystem's project manifest and lock mechanism where supported. Choose a strictly checked language variant over its untyped counterpart by default. For dynamic languages use annotations and strict static checking. Prefer a general-purpose language when command orchestration grows into domain logic.
+- Reuse existing project infrastructure. Follow the [project setup requirements](../SKILL.md#before-writing-a-retained-program). Specify versions and use the ecosystem's lock mechanism where supported. For dynamic languages use annotations and strict static checking. Prefer a general-purpose language when command orchestration grows into domain logic.
 - Provide conventional locations for source, tests and configuration. Make setup, build where applicable, start, test, lint, type checking and formatting discoverable. Provide one command that runs all ordinary checks, including format verification without rewriting files. Reuse conventional commands instead of redundant wrappers.
 - For new projects and dependency changes, verify setup and checks in a clean environment. Use only declared prerequisites and documented steps. Look for undeclared global tools, cached results, machine paths and manually created directories. Report any limitation.
 
