@@ -36,7 +36,8 @@ Classify each deliverable by its intended use. A recurring job needs a project e
 
 1. Create or reuse a package manifest even with zero runtime dependencies. Declare the runtime, development tools, entry point and repeatable operations.
 2. Enable strict static checking of source and tests. Wire it into the single check command along with analysis, format checks and applicable test tiers. Demonstrate that a temporary type mismatch fails the check, then remove it.
-3. Verify a clean setup. If tools are missing, try permitted local or declared project dependencies. If still blocked, identify the missing prerequisite and report BLOCKED. Never silently fall back to a loose script.
+3. Define independently runnable unit, integration and end-to-end test commands for applicable tiers. Include all three in the combined check for a command that computes and stores results. Test the rule, the real storage boundary and the executable through its public arguments. A manual run cannot replace a repeatable end-to-end test. Reuse fixtures and keep each tier focused on its own risk.
+4. Verify a clean setup. If tools are missing, try permitted local or declared project dependencies. If still blocked, identify the missing prerequisite and report BLOCKED. Never silently fall back to a loose script.
 
 ## Work in verified increments
 
