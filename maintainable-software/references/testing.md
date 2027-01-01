@@ -19,6 +19,14 @@ Place each risk at the cheapest tier that can reveal it. Evaluate all three ordi
 
 Support individual tier runs and one combined ordinary run without external credentials. Keep live checks opt-in. Use real internal code, temporary storage and isolated databases where feasible. Substitute at costly, unsafe or unavailable boundaries, such as a local service double. State what remains unverified. Control clocks and randomness.
 
+## Test the production path
+
+Start at the real entry point and trace the rule to the implementation the test exercises. Keep fixtures, builders and test adapters in the test suite. Never add a parallel calculation, alias, class, method, branch, setting or public interface solely to give tests a target. Prefer testing private behavior through its caller.
+
+For example, if a report calculates a fee inline, test the report or extract the rule and make the report call it. Remove the inline copy. A unit test that catches a mutation in a separate fee helper says nothing about the report.
+
+Extracting pure logic and isolating external dependencies are useful when production uses those boundaries. For a contract intended for external consumers, exercise the published interface as a consumer would. Exporting a symbol alone does not establish a contract.
+
 ## Demonstrate detection
 
 1. Write the behavioral test first. For a bug, reproduce the original symptom. Ensure the check reaches the target and fails on the intended assertion. Resolve setup failures first.

@@ -39,6 +39,10 @@ Classify each deliverable by its intended use. A recurring job needs a project e
 3. Define independently runnable unit, integration and end-to-end test commands for applicable tiers. Include all three in the combined check for a command that computes and stores results. Test the rule, the real storage boundary and the executable through its public arguments. A manual run cannot replace a repeatable end-to-end test. Reuse fixtures and keep each tier focused on its own risk.
 4. Verify a clean setup. If tools are missing, try permitted local or declared project dependencies. If still blocked, identify the missing prerequisite and report BLOCKED. Never silently fall back to a loose script.
 
+## Production code integrity
+
+Never add production code or widen access solely for tests. Keep test helpers in test code. Test the implementation reached by real callers. Every new production helper must serve a runtime path or an explicitly required external contract, even if all tests were removed.
+
 ## Work in verified increments
 
 1. **Start from the intended outcome.** Define an observable acceptance check. Trace the entry point, callers, affected dependencies, similar implementations, types, tests and conventions. Establish the starting check results and protect existing work. Resolve facts locally. Make reversible low-impact choices; confirm ambiguous business rules and obtain authorization before irreversible operations.
